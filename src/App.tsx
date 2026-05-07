@@ -921,12 +921,19 @@ export default function App() {
                 </p>
                 <button 
                   onClick={() => setIsPWA(true)} 
-                  className="mt-4 text-[10px] text-stone-700 uppercase tracking-widest hover:text-stone-500 transition-colors"
+                  className="mt-6 w-full py-4 bg-stone-800 hover:bg-stone-700 text-stone-300 font-bold rounded-2xl transition-colors border border-stone-700"
                 >
-                  {language === 'es' ? 'Ya lo instalé, déjame entrar' : 'I already installed it, let me in'}
+                  {language === 'es' ? 'CONTINUAR SIN INSTALAR' : 'CONTINUE WITHOUT INSTALL'}
                 </button>
               </div>
             )}
+            
+            <button 
+              onClick={() => setIsPWA(true)} 
+              className="mt-4 text-[10px] text-stone-700 uppercase tracking-widest hover:text-stone-500 transition-colors"
+            >
+              {language === 'es' ? 'Ya lo instalé, déjame entrar' : 'I already installed it, let me in'}
+            </button>
             
             <p className="mt-12 text-stone-700 text-xs font-mono uppercase tracking-[0.2em]">
               Backspace Studio Games • Sonsonate, SV
